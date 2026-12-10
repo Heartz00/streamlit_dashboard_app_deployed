@@ -1,6 +1,6 @@
 base58==2.0
 matplotlib==3.5.2
-pipreqs==0.4.11
+pipreqs==0.4.12
 plotly==5.9.0
 toml==0.10.2
 streamlit==1.25.0
